@@ -7,7 +7,9 @@ authors = [
     { name = "jacerobinson21@gmail.com", email = "12394543+JaceRobinson8@users.noreply.github.com" }
 ]
 requires-python = ">=3.15"
-dependencies = []
+dependencies = [
+    "pandas>=3.1.2",
+]
 
 [project.scripts]
 wheres-the-money = "wheres_the_money:main"
